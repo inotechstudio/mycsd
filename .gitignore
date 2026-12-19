@@ -1,0 +1,11 @@
+# secrets - JANGAN commit
+creds.py
+session.session
+session.session-journal
+
+# runtime
+.venv/
+__pycache__/
+*.log
+events.db
+events.db-journal
