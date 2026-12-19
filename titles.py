@@ -52,7 +52,7 @@ def display_title(stored, raw):
     t = tidy(stored)
     if needs_rederive(t):
         t = from_raw(raw) or t
-    return smart_case(t)[:140] or "(tanpa tajuk)"
+    return smart_case(t)[:140] or "(untitled)"
 
 def dedupe_key(title, date_start):
     return (re.sub(r"[^a-z0-9]", "", title.lower()), date_start)
